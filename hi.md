@@ -3,8 +3,10 @@ THEME DU PROJET : conception d'un site Web de commission( logements et transport
 AUTEUR
 
 TANGENYI ALAIN OLIVIER ANIA CONSTANTIN MASIRIKA MICHAEL KIYUNDAMA KINDALA ANAS
+nicolascodage65@gmail.com
 
-CONTINUER
+
+Résume
 
 Le projet vise à créer un site de commission qui facilite la recherche et la réservation de logements et de transports pour les étrangers dans des lieux inconnus. Le site offrira une plateforme conviviale où les utilisateurs pourront trouver des aménagements adaptés à leurs besoins et des options de transport pour se déplacer facilement. L'objectif est de simplifier le processus de planification de voyage pour les étrangers en leur offrant un service complet et fiable pour rendre leur séjour plus agréable et sans stress.
 
